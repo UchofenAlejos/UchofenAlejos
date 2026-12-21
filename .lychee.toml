@@ -4,6 +4,6 @@ exclude = [
   "https://skillicons.dev",
   "https://capsule-render.vercel.app",
 ]
-include_fragments = true
+include_fragments = "full"
 max_concurrency = 8
 timeout = 20
