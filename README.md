@@ -153,6 +153,7 @@ I'm a **7th-semester Systems and Computer Engineering student** at **Universidad
 - **P4H Bionics** — Introduction to Bionic Androids & AI
 - **P4H Bionics** — Brain Computer Interfaces
 - **P4H Bionics** — 3D Bionic Exoskeleton
+- **Cisco CCNA** — Introducción a las redes de datos
 
 </details>
 
