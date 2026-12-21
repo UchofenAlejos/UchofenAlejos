@@ -137,7 +137,6 @@ I enjoy creating software that combines **functionality, security, and exception
 | 🇯🇵 **Japanese** | A1 |
 | 🇰🇷 **Korean** | A1 |
 | 🇨🇳 **Chinese** | A1 |
-| 🇵🇭 **Tagalog** | A1 |
 
 </div>
 
